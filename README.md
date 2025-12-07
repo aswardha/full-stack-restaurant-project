@@ -40,4 +40,3 @@ Features:
 
 ## Notes
 - SMTP: set `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_TO` in backend `.env` to enable email notifications.
-- This is a starter project — extend with auth, ordering system, admin panel, payments, etc.
